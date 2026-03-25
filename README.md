@@ -1,59 +1,85 @@
-# 📊 Dashboard de Ventas en Power BI
+# 🌱 Sensor de Humedad IoT con Visualización en Power BI
 
 ## 📌 Descripción del Proyecto
 
-Proyecto de Business Intelligence enfocado en el análisis de ventas mediante Power BI, con el objetivo de transformar datos comerciales en información clara y útil para la toma de decisiones.
+Proyecto orientado al monitoreo de humedad mediante un sistema IoT, que captura datos en tiempo real y los transforma en información visual a través de Power BI para facilitar el análisis y la toma de decisiones.
+
+El objetivo es supervisar condiciones ambientales y detectar variaciones en los niveles de humedad mediante dashboards interactivos.
 
 ---
 
-## 🖥️ Vista del Dashboard
+## 🖥️ Vista del Sistema
 
-* Dashboard principal
-* Análisis por producto
-* Distribución por región
-* Comparación por categorías
-* Tendencia de ventas
+* Dispositivo sensor de humedad
+* Captura de datos en tiempo real
+* Almacenamiento de datos
+* Dashboard en Power BI
+* Visualización de métricas
 
 ---
 
-## 📈 Indicadores Analizados
+## 🎯 Funcionalidades Principales
 
-* 💰 Total de ventas
-* 📦 Cantidad de productos vendidos
-* 🗂️ Ventas por categoría
-* 🌍 Ventas por región
-* 🏷️ Ventas por producto
-* 📊 Tendencia de ventas en el tiempo
-* 📉 Comparación entre segmentos
+* 🌡️ Medición de humedad en tiempo real
+* 📡 Envío de datos desde el sensor
+* 📊 Visualización de datos en Power BI
+* 📈 Análisis de tendencias
+* 🚨 Identificación de valores críticos
+
+---
+
+## 📊 Indicadores Analizados
+
+* Nivel de humedad (%)
+* Promedio de humedad
+* Valores máximos y mínimos
+* Variación de humedad en el tiempo
+* Frecuencia de registros
+* Detección de anomalías
+
+---
+
+## ⚙️ Componentes del Sistema
+
+* Sensor de humedad
+* Microcontrolador (Arduino / ESP32 / similar)
+* Comunicación de datos
+* Base de datos o almacenamiento
+* Dashboard en Power BI
 
 ---
 
 ## 👨‍💻 Mi Contribución
 
-* Limpieza y transformación de datos
-* Modelado de datos
-* Creación del dashboard en Power BI
-* Diseño de visualizaciones interactivas
-* Definición de KPIs
-* Implementación de filtros dinámicos
+* Integración del sistema IoT
+* Recolección y procesamiento de datos
+* Desarrollo del dashboard en Power BI
+* Creación de visualizaciones interactivas
+* Análisis de datos
 
 ---
 
 ## 🛠️ Tecnologías Utilizadas
 
+* Arduino / ESP32
+* Sensores de humedad
 * Power BI
-* Excel / CSV
-* DAX
-* Modelado de datos (Star Schema)
+* Excel / CSV / Base de datos
+* IoT
 
 ---
 
-## 📂 Archivo del Proyecto
+## 📂 Estructura del Proyecto
 
-**IOT.pbix**
+El repositorio incluye:
+
+* Código del sensor
+* Scripts de captura de datos
+* Archivo Power BI (.pbix)
+* Documentación del proyecto
 
 ---
 
 ## 🧠 Metodología
 
-Se utilizó un enfoque basado en análisis exploratorio de datos (EDA) y diseño centrado en el usuario, priorizando la claridad visual y la interactividad.
+El proyecto se desarrolló bajo un enfoque práctico e iterativo, integrando hardware y software para la captura, procesamiento y análisis de datos.
