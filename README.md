@@ -50,7 +50,7 @@ Proyecto de Business Intelligence enfocado en el análisis de ventas mediante Po
 
 ## 📂 Archivo del Proyecto
 
-**Caso Practico.pbix**
+**IOT.pbix**
 
 ---
 
